@@ -2,7 +2,7 @@
 
 那覇発の航空券セール情報を毎日集め、判定ラインを超えた「即買い」「安い」と、
 那覇に就航している会社の「全路線セール」だけをメールで通知する。
-構成は [nyusatsu-watch](https://github.com/jibunroom/nyusatsu-watch) を流用（GitHub Actions + Gemini + お名前.com SMTP）。
+構成は [nyusatsu-watch](https://github.com/ysota0820/nyusatsu-watch) を流用（GitHub Actions + Gemini + お名前.com SMTP）。
 
 **最優先は「大事なセールを逃さない」**。そのための仕組み:
 

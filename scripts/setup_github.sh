@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-REPO="jibunroom/naha-air-watch"
+REPO="ysota0820/naha-air-watch"
 SRC_ENV="../nyusatsu/.env"
 MAIL_TO="y.sota0820@gmail.com"
 

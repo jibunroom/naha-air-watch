@@ -2,7 +2,7 @@
 
 http:
   # 連絡先は公開リポジトリのURL。個人のメールアドレスは他サイトに送らない
-  user_agent: "naha-air-watch/1.0 (personal fare monitor; +https://github.com/jibunroom/naha-air-watch)"
+  user_agent: "naha-air-watch/1.0 (personal fare monitor; +https://github.com/ysota0820/naha-air-watch)"
   timeout_sec: 20
   retries: 1
   host_interval_sec: 2.0
